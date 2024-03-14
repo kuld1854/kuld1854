@@ -1,7 +1,5 @@
 - 👋 Hi, I’m Kuldeep Chaudhary
-- 👀 I’m interested in Data Structure and Algorithm with C++.
-- 🌱 I’m currently learning DSA
-- 💞️ I’m looking to collaborate on DSA
+- 👀 I’m interested in Data Science.
 - 📫 How to reach me kuld1854@gmail.com
 
 <!---
